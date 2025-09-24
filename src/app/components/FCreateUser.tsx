@@ -134,6 +134,102 @@ function FCreateUser({
           />
           {errors.image && <p>{errors.image.message}</p>}
         </div>
+
+        <div>
+          <label
+            className=" block text-sm font-medium text-gray-300 mb-2"
+            htmlFor="bookname"
+          >
+            Nombre del libro
+          </label>
+          <input
+            type="text"
+            id="bookname"
+            aria-invalid={Boolean(errors.bookname) || undefined}
+            {...register("bookname")}
+            className="w-full px-5 py-4 text-lg rounded-xl bg-gray-800 border border-gray-700 
+               text-white placeholder-gray-400 
+               focus:ring-2 focus:ring-purple-500 focus:border-purple-500"
+          />
+          {errors.bookname && <p>{errors.bookname.message}</p>}
+        </div>
+
+        <div>
+          <label
+            className=" block text-sm font-medium text-gray-300 mb-2"
+            htmlFor="isbn"
+          >
+            isbn
+          </label>
+          <input
+            type="text"
+            id="isbn"
+            aria-invalid={Boolean(errors.isbn) || undefined}
+            {...register("isbn")}
+            className="w-full px-5 py-4 text-lg rounded-xl bg-gray-800 border border-gray-700 
+               text-white placeholder-gray-400 
+               focus:ring-2 focus:ring-purple-500 focus:border-purple-500"
+          />
+          {errors.isbn && <p>{errors.isbn.message}</p>}
+        </div>
+
+        <div>
+          <label
+            className=" block text-sm font-medium text-gray-300 mb-2"
+            htmlFor="bookimage"
+          >
+            bookimage
+          </label>
+          <input
+            type="url"
+            id="bookimage"
+            aria-invalid={Boolean(errors.bookimage) || undefined}
+            {...register("bookimage")}
+            className="w-full px-5 py-4 text-lg rounded-xl bg-gray-800 border border-gray-700 
+               text-white placeholder-gray-400 
+               focus:ring-2 focus:ring-purple-500 focus:border-purple-500"
+          />
+          {errors.bookimage && <p>{errors.bookimage.message}</p>}
+        </div>
+
+        <div>
+          <label
+            className=" block text-sm font-medium text-gray-300 mb-2"
+            htmlFor="publishingDate"
+          >
+            publishingDate
+          </label>
+          <input
+            type="text"
+            id="publishingDate"
+            aria-invalid={Boolean(errors.publishingDate) || undefined}
+            {...register("publishingDate")}
+            className="w-full px-5 py-4 text-lg rounded-xl bg-gray-800 border border-gray-700 
+               text-white placeholder-gray-400 
+               focus:ring-2 focus:ring-purple-500 focus:border-purple-500"
+          />
+          {errors.publishingDate && <p>{errors.publishingDate.message}</p>}
+        </div>
+
+        <div>
+          <label
+            className=" block text-sm font-medium text-gray-300 mb-2"
+            htmlFor="bookdescription"
+          >
+            bookdescription
+          </label>
+          <input
+            type="text"
+            id="bookdescription"
+            aria-invalid={Boolean(errors.bookdescription) || undefined}
+            {...register("bookdescription")}
+            className="w-full px-5 py-4 text-lg rounded-xl bg-gray-800 border border-gray-700 
+               text-white placeholder-gray-400 
+               focus:ring-2 focus:ring-purple-500 focus:border-purple-500"
+          />
+          {errors.bookdescription && <p>{errors.bookdescription.message}</p>}
+        </div>
+
         <div className="flex gap-4">
           {isEdit && (
             <button
